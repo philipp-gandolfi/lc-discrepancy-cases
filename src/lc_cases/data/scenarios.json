@@ -1,0 +1,513 @@
+{
+ "note": "MODEL data: every credit and presentation here is invented.",
+ "scenarios": [
+  {
+   "id": "S-01",
+   "title": "Clean presentation",
+   "expected": [],
+   "credit": {
+    "currency": "USD",
+    "amount": 100000,
+    "about": false,
+    "goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "quantity_in_units": true,
+    "latest_shipment": "2027-03-15",
+    "expiry": "2027-04-10",
+    "presentation_days": 21,
+    "partial_shipments_allowed": false,
+    "insurance_percent": null
+   },
+   "presentation": {
+    "presented": "2027-03-20",
+    "shipment": "2027-03-10",
+    "invoice_currency": "USD",
+    "invoice_amount": 100000,
+    "invoice_goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "partial": false,
+    "on_board_notation": true,
+    "bl_clauses": [],
+    "insurance_amount": 110000,
+    "insurance_date": "2027-03-09",
+    "cif_value": 100000
+   }
+  },
+  {
+   "id": "S-02",
+   "title": "Presented 25 days after shipment",
+   "expected": [
+    "LC-02"
+   ],
+   "credit": {
+    "currency": "USD",
+    "amount": 100000,
+    "about": false,
+    "goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "quantity_in_units": true,
+    "latest_shipment": "2027-03-15",
+    "expiry": "2027-04-10",
+    "presentation_days": 21,
+    "partial_shipments_allowed": false,
+    "insurance_percent": null
+   },
+   "presentation": {
+    "presented": "2027-04-04",
+    "shipment": "2027-03-10",
+    "invoice_currency": "USD",
+    "invoice_amount": 100000,
+    "invoice_goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "partial": false,
+    "on_board_notation": true,
+    "bl_clauses": [],
+    "insurance_amount": 110000,
+    "insurance_date": "2027-03-09",
+    "cif_value": 100000
+   }
+  },
+  {
+   "id": "S-03",
+   "title": "Presented after expiry",
+   "expected": [
+    "LC-01",
+    "LC-02"
+   ],
+   "credit": {
+    "currency": "USD",
+    "amount": 100000,
+    "about": false,
+    "goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "quantity_in_units": true,
+    "latest_shipment": "2027-03-15",
+    "expiry": "2027-04-10",
+    "presentation_days": 21,
+    "partial_shipments_allowed": false,
+    "insurance_percent": null
+   },
+   "presentation": {
+    "presented": "2027-04-12",
+    "shipment": "2027-03-10",
+    "invoice_currency": "USD",
+    "invoice_amount": 100000,
+    "invoice_goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "partial": false,
+    "on_board_notation": true,
+    "bl_clauses": [],
+    "insurance_amount": 110000,
+    "insurance_date": "2027-03-09",
+    "cif_value": 100000
+   }
+  },
+  {
+   "id": "S-04",
+   "title": "Shipped after the latest shipment date",
+   "expected": [
+    "LC-03"
+   ],
+   "credit": {
+    "currency": "USD",
+    "amount": 100000,
+    "about": false,
+    "goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "quantity_in_units": true,
+    "latest_shipment": "2027-03-15",
+    "expiry": "2027-04-10",
+    "presentation_days": 21,
+    "partial_shipments_allowed": false,
+    "insurance_percent": null
+   },
+   "presentation": {
+    "presented": "2027-03-25",
+    "shipment": "2027-03-17",
+    "invoice_currency": "USD",
+    "invoice_amount": 100000,
+    "invoice_goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "partial": false,
+    "on_board_notation": true,
+    "bl_clauses": [],
+    "insurance_amount": 110000,
+    "insurance_date": "2027-03-16",
+    "cif_value": 100000
+   }
+  },
+  {
+   "id": "S-05",
+   "title": "Invoice in euros",
+   "expected": [
+    "LC-04"
+   ],
+   "credit": {
+    "currency": "USD",
+    "amount": 100000,
+    "about": false,
+    "goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "quantity_in_units": true,
+    "latest_shipment": "2027-03-15",
+    "expiry": "2027-04-10",
+    "presentation_days": 21,
+    "partial_shipments_allowed": false,
+    "insurance_percent": null
+   },
+   "presentation": {
+    "presented": "2027-03-20",
+    "shipment": "2027-03-10",
+    "invoice_currency": "EUR",
+    "invoice_amount": 100000,
+    "invoice_goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "partial": false,
+    "on_board_notation": true,
+    "bl_clauses": [],
+    "insurance_amount": 110000,
+    "insurance_date": "2027-03-09",
+    "cif_value": 100000
+   }
+  },
+  {
+   "id": "S-06",
+   "title": "Invoice above the credit amount",
+   "expected": [
+    "LC-05"
+   ],
+   "credit": {
+    "currency": "USD",
+    "amount": 100000,
+    "about": false,
+    "goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "quantity_in_units": true,
+    "latest_shipment": "2027-03-15",
+    "expiry": "2027-04-10",
+    "presentation_days": 21,
+    "partial_shipments_allowed": false,
+    "insurance_percent": null
+   },
+   "presentation": {
+    "presented": "2027-03-20",
+    "shipment": "2027-03-10",
+    "invoice_currency": "USD",
+    "invoice_amount": 104000,
+    "invoice_goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "partial": false,
+    "on_board_notation": true,
+    "bl_clauses": [],
+    "insurance_amount": 110000,
+    "insurance_date": "2027-03-09",
+    "cif_value": 100000
+   }
+  },
+  {
+   "id": "S-07",
+   "title": "'About' allows 10 percent more",
+   "expected": [],
+   "credit": {
+    "currency": "USD",
+    "amount": 100000,
+    "about": true,
+    "goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "quantity_in_units": true,
+    "latest_shipment": "2027-03-15",
+    "expiry": "2027-04-10",
+    "presentation_days": 21,
+    "partial_shipments_allowed": false,
+    "insurance_percent": null
+   },
+   "presentation": {
+    "presented": "2027-03-20",
+    "shipment": "2027-03-10",
+    "invoice_currency": "USD",
+    "invoice_amount": 108000,
+    "invoice_goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2150,
+    "partial": false,
+    "on_board_notation": true,
+    "bl_clauses": [],
+    "insurance_amount": 110000,
+    "insurance_date": "2027-03-09",
+    "cif_value": 100000
+   }
+  },
+  {
+   "id": "S-08",
+   "title": "Quantity short, stated in individual items",
+   "expected": [
+    "LC-06"
+   ],
+   "credit": {
+    "currency": "USD",
+    "amount": 100000,
+    "about": false,
+    "goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "quantity_in_units": true,
+    "latest_shipment": "2027-03-15",
+    "expiry": "2027-04-10",
+    "presentation_days": 21,
+    "partial_shipments_allowed": false,
+    "insurance_percent": null
+   },
+   "presentation": {
+    "presented": "2027-03-20",
+    "shipment": "2027-03-10",
+    "invoice_currency": "USD",
+    "invoice_amount": 97500,
+    "invoice_goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 1950,
+    "partial": false,
+    "on_board_notation": true,
+    "bl_clauses": [],
+    "insurance_amount": 110000,
+    "insurance_date": "2027-03-09",
+    "cif_value": 100000
+   }
+  },
+  {
+   "id": "S-09",
+   "title": "Bulk quantity 4 percent short is within 5 percent",
+   "expected": [],
+   "credit": {
+    "currency": "USD",
+    "amount": 100000,
+    "about": false,
+    "goods": "20 metric tons shelled almonds",
+    "quantity": 20,
+    "quantity_in_units": false,
+    "latest_shipment": "2027-03-15",
+    "expiry": "2027-04-10",
+    "presentation_days": 21,
+    "partial_shipments_allowed": false,
+    "insurance_percent": null
+   },
+   "presentation": {
+    "presented": "2027-03-20",
+    "shipment": "2027-03-10",
+    "invoice_currency": "USD",
+    "invoice_amount": 96000,
+    "invoice_goods": "20 metric tons shelled almonds",
+    "quantity": 19.2,
+    "partial": false,
+    "on_board_notation": true,
+    "bl_clauses": [],
+    "insurance_amount": 110000,
+    "insurance_date": "2027-03-09",
+    "cif_value": 100000
+   }
+  },
+  {
+   "id": "S-10",
+   "title": "Goods description does not correspond",
+   "expected": [
+    "LC-07"
+   ],
+   "credit": {
+    "currency": "USD",
+    "amount": 100000,
+    "about": false,
+    "goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "quantity_in_units": true,
+    "latest_shipment": "2027-03-15",
+    "expiry": "2027-04-10",
+    "presentation_days": 21,
+    "partial_shipments_allowed": false,
+    "insurance_percent": null
+   },
+   "presentation": {
+    "presented": "2027-03-20",
+    "shipment": "2027-03-10",
+    "invoice_currency": "USD",
+    "invoice_amount": 100000,
+    "invoice_goods": "2,000 steel clamps",
+    "quantity": 2000,
+    "partial": false,
+    "on_board_notation": true,
+    "bl_clauses": [],
+    "insurance_amount": 110000,
+    "insurance_date": "2027-03-09",
+    "cif_value": 100000
+   }
+  },
+  {
+   "id": "S-11",
+   "title": "Partial shipment where prohibited (half the items)",
+   "expected": [
+    "LC-06",
+    "LC-08"
+   ],
+   "credit": {
+    "currency": "USD",
+    "amount": 100000,
+    "about": false,
+    "goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "quantity_in_units": true,
+    "latest_shipment": "2027-03-15",
+    "expiry": "2027-04-10",
+    "presentation_days": 21,
+    "partial_shipments_allowed": false,
+    "insurance_percent": null
+   },
+   "presentation": {
+    "presented": "2027-03-20",
+    "shipment": "2027-03-10",
+    "invoice_currency": "USD",
+    "invoice_amount": 50000,
+    "invoice_goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 1000,
+    "partial": true,
+    "on_board_notation": true,
+    "bl_clauses": [],
+    "insurance_amount": 110000,
+    "insurance_date": "2027-03-09",
+    "cif_value": 100000
+   }
+  },
+  {
+   "id": "S-12",
+   "title": "No on-board notation",
+   "expected": [
+    "LC-09"
+   ],
+   "credit": {
+    "currency": "USD",
+    "amount": 100000,
+    "about": false,
+    "goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "quantity_in_units": true,
+    "latest_shipment": "2027-03-15",
+    "expiry": "2027-04-10",
+    "presentation_days": 21,
+    "partial_shipments_allowed": false,
+    "insurance_percent": null
+   },
+   "presentation": {
+    "presented": "2027-03-20",
+    "shipment": "2027-03-10",
+    "invoice_currency": "USD",
+    "invoice_amount": 100000,
+    "invoice_goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "partial": false,
+    "on_board_notation": false,
+    "bl_clauses": [],
+    "insurance_amount": 110000,
+    "insurance_date": "2027-03-09",
+    "cif_value": 100000
+   }
+  },
+  {
+   "id": "S-13",
+   "title": "Bill of lading notes damaged packing",
+   "expected": [
+    "LC-10"
+   ],
+   "credit": {
+    "currency": "USD",
+    "amount": 100000,
+    "about": false,
+    "goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "quantity_in_units": true,
+    "latest_shipment": "2027-03-15",
+    "expiry": "2027-04-10",
+    "presentation_days": 21,
+    "partial_shipments_allowed": false,
+    "insurance_percent": null
+   },
+   "presentation": {
+    "presented": "2027-03-20",
+    "shipment": "2027-03-10",
+    "invoice_currency": "USD",
+    "invoice_amount": 100000,
+    "invoice_goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "partial": false,
+    "on_board_notation": true,
+    "bl_clauses": [
+     "3 cartons damaged on receipt"
+    ],
+    "insurance_amount": 110000,
+    "insurance_date": "2027-03-09",
+    "cif_value": 100000
+   }
+  },
+  {
+   "id": "S-14",
+   "title": "Insurance at 100 percent of CIF value",
+   "expected": [
+    "LC-11"
+   ],
+   "credit": {
+    "currency": "USD",
+    "amount": 100000,
+    "about": false,
+    "goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "quantity_in_units": true,
+    "latest_shipment": "2027-03-15",
+    "expiry": "2027-04-10",
+    "presentation_days": 21,
+    "partial_shipments_allowed": false,
+    "insurance_percent": null
+   },
+   "presentation": {
+    "presented": "2027-03-20",
+    "shipment": "2027-03-10",
+    "invoice_currency": "USD",
+    "invoice_amount": 100000,
+    "invoice_goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "partial": false,
+    "on_board_notation": true,
+    "bl_clauses": [],
+    "insurance_amount": 100000,
+    "insurance_date": "2027-03-09",
+    "cif_value": 100000
+   }
+  },
+  {
+   "id": "S-15",
+   "title": "Insurance dated after shipment",
+   "expected": [
+    "LC-12"
+   ],
+   "credit": {
+    "currency": "USD",
+    "amount": 100000,
+    "about": false,
+    "goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "quantity_in_units": true,
+    "latest_shipment": "2027-03-15",
+    "expiry": "2027-04-10",
+    "presentation_days": 21,
+    "partial_shipments_allowed": false,
+    "insurance_percent": null
+   },
+   "presentation": {
+    "presented": "2027-03-20",
+    "shipment": "2027-03-10",
+    "invoice_currency": "USD",
+    "invoice_amount": 100000,
+    "invoice_goods": "2,000 stainless steel hose clamps, SAE J1508",
+    "quantity": 2000,
+    "partial": false,
+    "on_board_notation": true,
+    "bl_clauses": [],
+    "insurance_amount": 110000,
+    "insurance_date": "2027-03-11",
+    "cif_value": 100000
+   }
+  }
+ ]
+}
